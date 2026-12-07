@@ -331,6 +331,9 @@ can investigate changes to group permissions.
 
 ### Additional CloudTrail Event Record Analysis
 
+![CloudTrail Policy Attachment JSON Details](screenshots/04-cloudtrail-policy-attachment-json-details.png)
+
+
 I examined the JSON event record for the AttachGroupPolicy activity.
 
 The event showed that the SecurityAuditors group received the SecurityAuditorReadOnlyPolicy.
