@@ -255,3 +255,19 @@ During Phase 3, I learned how to manage AWS IAM permissions and apply the princi
 ### Key Takeaway
 
 I learned that AWS IAM is an important part of cloud security. Properly managing users, groups, and permissions helps reduce the risk of unauthorised access to AWS resources.
+
+# Project 2: AWS CloudTrail and CloudWatch Security Monitoring
+
+## Project Overview
+
+This project focuses on monitoring AWS account activity and detecting suspicious security events.
+
+I used AWS CloudTrail to record AWS API activity and Amazon CloudWatch to monitor selected events and create security alerts.
+
+## Objectives
+
+- Understand how CloudTrail records AWS activity.
+- Monitor failed AWS console sign-in attempts.
+- Create a CloudWatch metric filter and alarm.
+- Investigate IAM policy changes.
+- Apply basic cloud security monitoring practices.
