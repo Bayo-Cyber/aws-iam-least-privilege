@@ -271,3 +271,32 @@ I used AWS CloudTrail to record AWS API activity and Amazon CloudWatch to monito
 - Create a CloudWatch metric filter and alarm.
 - Investigate IAM policy changes.
 - Apply basic cloud security monitoring practices.
+
+- 
+### Phase 1: CloudTrail Event Investigation
+
+I used AWS CloudTrail Event History to investigate IAM user creation activities from my previous AWS IAM and Least Privilege project.
+
+I located a CreateUser event for the test-security-auditor account.
+
+**Investigation findings:**
+
+- Event name: CreateUser
+- User who performed the action: Root account
+- IAM user created: test-security-auditor
+- AWS Region: us-east-1
+- Event source: iam.amazonaws.com
+- Result: Successful
+
+I also reviewed the CloudTrail JSON event record to understand the eventTime, sourceIPAddress, requestParameters and responseElements fields.
+
+**What I learned:**
+
+I learned how CloudTrail records IAM user creation activities and how security analysts can use event information to investigate changes to AWS identities and permissions.
+
+**Screenshots:**
+
+![CloudTrail IAM CreateUser Events](screenshots/01-cloudtrail-iam-createuser-events.png)
+
+![CloudTrail CreateUser Event Details](screenshots/02-cloudtrail-createuser-event-details.png)
+
