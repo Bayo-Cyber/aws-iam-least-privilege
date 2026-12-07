@@ -300,4 +300,49 @@ I learned how CloudTrail records IAM user creation activities and how security a
 
 ![CloudTrail CreateUser Event Details](screenshots/02-cloudtrail-createuser-event-details.png)
 
+### Phase 2: IAM Policy Change Investigation
 
+I used AWS CloudTrail to investigate IAM policy
+attachment activities.
+
+I searched for AttachGroupPolicy events to identify
+when managed policies were attached to IAM groups.
+
+**Investigation findings:**
+
+- Event name: AttachGroupPolicy
+- IAM group: [Group name]
+- Policy attached: [Policy name]
+- User who performed the action: [Username]
+- AWS Region: us-east-1
+- Result: [Successful / Failed]
+
+**What I learned:**
+
+I learned how CloudTrail records IAM policy
+attachment activities and how security analysts
+can investigate changes to group permissions.
+
+**Screenshots:**
+
+![IAM Policy Attachment](screenshots/03-cloudtrail-attach-group-policy.png)
+
+
+
+### Additional CloudTrail Event Record Analysis
+
+I examined the JSON event record for the AttachGroupPolicy activity.
+
+The event showed that the SecurityAuditors group received the SecurityAuditorReadOnlyPolicy.
+
+I also identified the following details:
+
+- Management event: true
+- Read-only: false
+- Event type: AwsApiCall
+- Session credentials from console: true
+- Response elements: null
+
+I learned that responseElements can be null for certain successful AWS API operations and that this does not automatically indicate an error.
+
+This investigation improved my understanding of how CloudTrail records IAM permission changes.
