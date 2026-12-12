@@ -349,3 +349,33 @@ I also identified the following details:
 I learned that responseElements can be null for certain successful AWS API operations and that this does not automatically indicate an error.
 
 This investigation improved my understanding of how CloudTrail records IAM permission changes.
+
+
+### Phase 3: Developers Group Policy Investigation
+
+I used AWS CloudTrail to investigate the policy attachment activity for my Developers IAM group.
+
+I located an AttachGroupPolicy event and identified the DeveloperLeastPrivilegePolicy attached to the group.
+
+**Investigation findings:**
+
+- Event name: AttachGroupPolicy
+- IAM group: Developers
+- Policy attached: DeveloperLeastPrivilegePolicy
+- User performing the action: Root
+- AWS Region: us-east-1
+- MFA authenticated: true
+- Read-only: false
+- Result: No API error recorded
+
+**What I learned:**
+
+I learned how CloudTrail records IAM policy attachment activities and how to identify the policies assigned to different IAM groups.
+
+I also understood how different groups can receive different permissions based on their responsibilities.
+
+**Screenshots:**
+
+![Developers Policy Attachment](screenshots/05-cloudtrail-developers-policy-attachment.png)
+
+![Developers Policy JSON](screenshots/06-cloudtrail-developers-policy-attachment-json.png)
