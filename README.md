@@ -92,6 +92,8 @@ This gave me a clean starting point for creating my IAM environment.
 
 **Evidence:**
 
+![Initial IAM Users](screenshots/00-initial-iam-users.png)
+
 ![Initial IAM Users](screenshots/01-initial-iam-users.png)
 
 ![Initial IAM Groups](screenshots/02-initial-iam-groups.png)
