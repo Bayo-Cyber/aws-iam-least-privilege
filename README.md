@@ -110,7 +110,7 @@ I created two IAM Users and IAM groups for different job roles.
 Creating groups makes it easier to manage permissions for different users.
 
 **Evidence:**
-![IAM Groups Overview](screenshots/02-iam-groups-overview.png)
+![IAM Groups Overview](screenshots/02a-iam-groups-overview.png)
 ![IAM Groups Created](screenshots/03-iam-groups-created.png)
 
 ### Stage 4: Create Custom IAM Policies
