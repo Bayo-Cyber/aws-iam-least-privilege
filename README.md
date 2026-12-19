@@ -92,15 +92,15 @@ This gave me a clean starting point for creating my IAM environment.
 
 **Evidence:**
 
-![Initial IAM Users](screenshots/00-initial-iam-users.png)
-
 ![Initial IAM Users](screenshots/01-initial-iam-users.png)
 
 ![Initial IAM Groups](screenshots/02-initial-iam-groups.png)
 
-### Step 2: Create IAM Groups
+### Step 2: Create IAM User Users and Groups
 
-I created two IAM groups for different job roles.
+I created two IAM Users and IAM groups for different job roles.
+
+|Users: test-developer and test-security-auditor
 
 | Group name | Purpose |
 |---|---|
@@ -110,7 +110,7 @@ I created two IAM groups for different job roles.
 Creating groups makes it easier to manage permissions for different users.
 
 **Evidence:**
-
+![IAM Groups Overview](screenshots/02-iam-groups-overview.png)
 ![IAM Groups Created](screenshots/03-iam-groups-created.png)
 
 ### Stage 4: Create Custom IAM Policies
